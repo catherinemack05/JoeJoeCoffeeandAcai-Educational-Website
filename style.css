@@ -58,3 +58,8 @@
 .menu-items li > span:first-child{white-space:nowrap;font-size:clamp(13px, 1.1vw, 15px);letter-spacing:-.02em}
 .menu-items li .strawberry-name{font-size:clamp(13px, 1.1vw, 15px)}
 @media(max-width:480px){.menu-items li > span:first-child,.menu-items li .strawberry-name{font-size:14px}}
+
+/* Give menu items a wider column while retaining the café imagery. */
+@media(min-width:801px){.menu-panel{grid-template-columns:minmax(0, 35fr) minmax(0, 65fr)}.menu-copy{padding-left:8%;padding-right:8%}}
+@media(min-width:561px) and (max-width:800px){.menu-panel{grid-template-columns:minmax(0, 30fr) minmax(0, 70fr)}.menu-copy{padding-left:7%;padding-right:7%}}
+@media(max-width:560px){.menu-copy{padding-left:5%;padding-right:5%}}
