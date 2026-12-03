@@ -63,3 +63,5 @@
 @media(min-width:801px){.menu-panel{grid-template-columns:minmax(0, 35fr) minmax(0, 65fr)}.menu-copy{padding-left:8%;padding-right:8%}}
 @media(min-width:561px) and (max-width:800px){.menu-panel{grid-template-columns:minmax(0, 30fr) minmax(0, 70fr)}.menu-copy{padding-left:7%;padding-right:7%}}
 @media(max-width:560px){.menu-copy{padding-left:5%;padding-right:5%}}
+
+.educational-notice{background:#fffaf0;color:#44372c;text-align:center;padding:12px 20px;font-size:13px;line-height:1.5;border-bottom:1px solid #e9dbcd}
